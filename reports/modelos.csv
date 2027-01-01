@@ -1,0 +1,4 @@
+modelo,auc_validacao,auc_teste,precisao,recall,VP,FP,FN,VN,parametro
+XGBoost,0.863487,0.854739,0.668790,0.561497,210,104,164,931,{'xgbclassifier__max_depth': 3}
+Random Forest,0.860503,0.852153,0.684588,0.510695,191,88,183,947,{'randomforestclassifier__max_depth': 6}
+Regressão logística,0.859125,0.848702,0.638806,0.572193,214,121,160,914,{'logisticregression__C': 1.0}
